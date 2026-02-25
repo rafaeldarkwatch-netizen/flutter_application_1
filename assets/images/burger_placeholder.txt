@@ -1,0 +1,3 @@
+# Imagem placeholder para Classic Burger
+# Esta é uma imagem temporária para demonstração
+# Para adicionar imagem real, substitua este arquivo por uma imagem .jpg ou .png

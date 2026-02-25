@@ -1,0 +1,1 @@
+[{"id":"1","name":"X-Bacon","price":28.0,"category":"Hambúrguer","imagePath":null,"ingredients":["Pão","Carne","Queijo","Bacon"],"addOns":[{"name":"Ovo","price":2.0},{"name":"Bacon Extra","price":5.0}]},{"id":"2","name":"Coca-Cola","price":6.0,"category":"Bebidas","imagePath":null,"ingredients":[],"addOns":[]}]

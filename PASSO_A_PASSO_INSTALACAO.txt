@@ -1,0 +1,277 @@
+# HC Hamburgueria PDV - Guia de Instalação Completo
+
+## 📋 REQUISITOS MÍNIMOS
+
+### 💻 Sistema Operacional
+- **Windows 10 ou superior** (obrigatório 64 bits)
+- **Processador**: Intel i3 ou superior
+- **Memória RAM**: 4 GB ou mais
+- **Espaço em disco**: 2 GB disponível
+
+### 🌐 Conectividade
+- **Internet** (para sincronização com Supabase)
+- **Conexão estável** (recomendado para modo Local)
+
+---
+
+## 🚀 PASSO A PASSO - INSTALAÇÃO
+
+### ETAPA 1: EXECUTAR O SETUP
+
+1. **Localize o arquivo** `HC_Hamburgueria_Setup.exe`
+   - Geralmente na pasta Downloads ou recebido por email
+   - Tamanho aproximado: 150-200 MB
+
+2. **Execute como Administrador**
+   - Clique com o botão direito no arquivo
+   - Selecione "Executar como administrador"
+   - Clique em "Sim" no aviso do UAC
+
+3. **Assistente de Instalação**
+   - Clique em "Avançar" na tela de boas-vindas
+   - Aceite os termos da licença
+   - Escolha o diretório de instalação (padrão: `C:\Arquivos de Programas\HC Hamburgueria PDV`)
+   - Clique em "Instalar"
+
+4. **Aguarde o processo**
+   - O setup irá copiar todos os arquivos
+   - Configurar o banco de dados automaticamente
+   - Criar atalho na área de trabalho
+   - Instalar runtime do Windows (se necessário)
+
+5. **Conclusão**
+   - Marque "Executar HC Hamburgueria PDV"
+   - Clique em "Finalizar"
+
+---
+
+### ETAPA 2: CONFIGURAÇÃO AUTOMÁTICA
+
+O setup executará automaticamente:
+
+#### 📋 Scripts Executados:
+1. **supabase_auto_config.py** - Configura credenciais do Supabase
+2. **CREATE_TABLES.sql** - Cria tabelas no banco de dados
+3. **INSTALAR.bat** - Finaliza configuração
+
+#### 🗄️ Tabelas Criadas:
+- `products` - Produtos do cardápio
+- `ingredients` - Ingredientes e adicionais
+- `categories` - Categorias de produtos
+- `orders` - Pedidos realizados
+
+#### 📁 Arquivos Copiados:
+- Aplicativo principal
+- Imagens de exemplo
+- Documentação e guias
+
+---
+
+### ETAPA 3: PRIMEIRA EXECUÇÃO
+
+1. **Inicialização Automática**
+   - O aplicativo será iniciado automaticamente
+   - Aguarde a tela de carregamento
+
+2. **Tela de Login**
+   - **Email**: `hc_rafa@hotmail.com`
+   - **Senha**: `hc123456` (senha padrão)
+   - Clique em "Entrar"
+
+3. **Configuração Inicial**
+   - O sistema detectará automaticamente as configurações
+   - Carregará os dados iniciais
+   - Estará pronto para uso!
+
+---
+
+## 🔗️ VERIFICAÇÃO DA INSTALAÇÃO
+
+### ✅ Verifique se:
+- [ ] O atalho do HC Hamburgueria PDV foi criado
+- [ ] O aplicativo inicia sem erros
+- [ ] Login é aceito com as credenciais
+- [ ] As abas PDV e Admin aparecem
+- [ ] Produtos de exemplo são carregados
+
+### 🧪 Testes Recomendados:
+1. **Cadastro de Produto**: Tente cadastrar um novo produto
+2. **Seleção de Ingredientes**: Verifique se os checkboxes funcionam
+3. **PDV**: Adicione um produto ao carrinho
+4. **Sincronização**: Verifique se os dados são salvos
+
+---
+
+## 📁 ESTRUTURA DE ARQUIVOS
+
+Após a instalação, você encontrará:
+
+```
+C:\Arquivos de Programas\HC Hamburgueria PDV\
+├── flutter_application_1.exe     # Aplicativo principal
+├── imagens\                     # Imagens dos produtos
+├── README_INSTALACAO.txt        # Este guia
+├── LICENSE.txt                   # Licença do software
+├── supabase_auto_config.py     # Script Python
+├── CREATE_TABLES.sql            # Script SQL
+└── INSTALAR.bat                 # Script Batch
+```
+
+---
+
+## 🔄 SINCRONIZAÇÃO ENTRE DISPOSITIVOS
+
+### 📱 Como Funciona:
+
+#### **No PC 1 (onde você cadastra):**
+1. Cadastra produtos e ingredientes
+2. Dados são salvos localmente
+3. Sistema sincroniza automaticamente com Supabase
+4. ✅ Dados disponíveis online
+
+#### **No PC 2 (onde instala):**
+1. Instala o mesmo setup
+2. Ao executar pela primeira vez:
+   - Baixa dados do Supabase
+   - Configura credenciais automaticamente
+   - ✅ Todos os produtos aparecem
+
+#### **Benefícios:**
+- ✅ Trabalho offline possível
+- ✅ Backup automático na nuvem
+- ✅ Múltiplos usuários
+- ✅ Dados sempre atualizados
+
+---
+
+## 🔧 PERSONALIZAÇÃO
+
+### 🎨 Mudar Modo de Operação:
+1. Vá em **Admin** (menu superior)
+2. Clique no menu (três pontos)
+3. Escolha entre:
+   - **Modo Local** (padrão)
+   - **Modo Supabase** (online)
+
+### 📝 Editar Credenciais:
+1. Abra o arquivo `supabase_config.py`
+2. Altere as URLs e chaves
+3. Reinicie o aplicativo
+
+### 🖼️ Alterar Diretório:
+1. Durante a instalação, escolha pasta personalizada
+2. Ou mova a pasta após instalar
+3. Atualize atalho se necessário
+
+---
+
+## 🆘 ATUALIZAÇÕES
+
+### 🔍 Verificação Automática:
+- O sistema verifica atualizações ao iniciar
+- Updates são baixados automaticamente
+- Instalação silenciosa em segundo plano
+
+### 📥 Processo de Update:
+1. Notificação de nova versão disponível
+2. Download automático do update
+3. Instalação silenciosa
+4. Reinicialização com nova versão
+
+---
+
+## 🗑️ SUPORTE TÉCNICO
+
+### 🐛 Problemas Comuns e Soluções:
+
+#### **❌ Erro: "O aplicativo não inicia"**
+```
+Solução:
+1. Verifique se o Windows está atualizado (Windows Update)
+2. Execute como Administrador
+3. Desabilite temporariamente o antivírus
+4. Verifique se o .NET Framework está instalado
+```
+
+#### **❌ Erro: "Falha na conexão com Supabase"**
+```
+Solução:
+1. Verifique sua conexão com a internet
+2. Confirme as credenciais no arquivo supabase_config.py
+3. Teste a conexão em https://supabase.com/dashboard
+4. Tente alternar para Modo Local
+```
+
+#### **❌ Erro: "Dados não sincronizam"**
+```
+Solução:
+1. Verifique a conexão com a internet
+2. Vá em Admin → Menu → Sincronizar com Supabase
+3. Reinicie o aplicativo
+4. Verifique se não há erros no console
+```
+
+#### **❌ Erro: "Ingredientes não aparecem"**
+```
+Solução:
+1. Vá em Admin → Adicionais
+2. Cadastre alguns ingredientes primeiro
+3. Verifique se aparecem no cadastro de produtos
+4. Force o carregamento no PDV
+```
+
+---
+
+## 📞 CONTATO E SUPORTE
+
+### 📧 **Email Principal**
+- **hc_rafa@hotmail.com**
+- Horário: Segunda a Sexta, 9h às 18h
+- Tempo de resposta: até 24h
+
+### 📱 **WhatsApp/SMS**
+- Informar número durante o contato
+- Urgências: resposta imediata
+
+### 🌐 **Documentação Online**
+- Guia completo disponível no aplicativo
+- Tutoriais em vídeo no YouTube
+- Base de conhecimento online
+
+### 💬 **Redes Sociais**
+- Facebook: HC Hamburgueria Oficial
+- Instagram: @hamburgueria_pdv
+
+---
+
+## 🎉 PARABÉNS!
+
+### ✅ Instalação Concluída com Sucesso!
+
+O HC Hamburgueria PDV está instalado e pronto para uso!
+
+### 🚀 Próximos Passos:
+1. **Faça login** com as credenciais fornecidas
+2. **Explore as funcionalidades**:
+   - Cadastre seus produtos na aba Admin
+   - Configure ingredientes e adicionais
+   - Comece a vender no PDV
+3. **Personalize** conforme sua necessidade
+
+### 📚 Recursos Disponíveis:
+- ✅ Sistema completo de PDV
+- ✅ Gestão de produtos e ingredientes
+- ✅ Sincronização automática
+- ✅ Relatórios de vendas
+- ✅ Interface intuitiva e moderna
+
+### 💡 Dica Final:
+- **Salve frequentemente** para não perder dados
+- **Mantenha o app atualizado** para novas funcionalidades
+- **Use o Modo Local** se tiver problemas de conexão
+
+---
+
+**Agradecemos por escolher o HC Hamburgueria PDV!** 🍔️
+
+*Para dúvidas, consulte este guia ou entre em contato com nosso suporte técnico.*

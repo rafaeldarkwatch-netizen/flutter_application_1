@@ -1,0 +1,62 @@
+name: hc_hamburgueria_pdv
+description: "Sistema PDV Desktop Moderno para HC Hamburgueria"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # UI e Material Design
+  cupertino_icons: ^1.0.6
+  google_fonts: ^6.1.0
+
+  # Estado e Gerenciamento
+  provider: ^6.1.1
+
+  # Formatação e Internacionalização
+  intl: ^0.19.0
+
+  # Arquivos e Imagens
+  file_picker: ^6.2.0
+  path_provider: ^2.1.1
+  path: ^1.8.3
+
+  # HTTP e API
+  http: ^1.1.0
+
+  # Impressão e PDF
+  printing: ^5.11.0
+  pdf: ^3.10.0
+
+  # Utilitários
+  uuid: ^4.2.1
+
+  # Supabase - Banco de Dados Online
+  supabase_flutter: ^1.10.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  
+  # Plugin para gerar ícones do aplicativo
+  flutter_launcher_icons: ^0.13.1
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/
+    - assets/images/
+
+flutter_launcher_icons:
+  android: false
+  ios: false
+  windows:
+    generate: true
+    image_path: "assets/custom_icon.png"
+    icon_size: 48 # Tamanho para Windows
